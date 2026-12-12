@@ -18,3 +18,21 @@
 .hero-vial-label small{display:block;margin-top:5px;font:800 5px/1.1 "DM Sans",sans-serif;letter-spacing:.45px;}
 @media(max-width:900px){.hero-real-vial{transform:scale(.92);}}
 @media(max-width:650px){.hero-real-vial{width:230px;height:345px;transform:scale(.96);}.hero-vial-label{left:24%;top:43%;width:52%;height:29%;}.hero-vial-logo{height:21px;margin-bottom:5px;}.hero-vial-label b{font-size:9px;}.hero-vial-label strong{font-size:12px;}}
+
+/* Vial realista padronizado nos cards do catálogo */
+.catalog-vial{position:relative;z-index:1;width:142px;height:190px;display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 12px 11px #172b4533);}
+.catalog-vial-photo{width:100%;height:100%;display:block;object-fit:contain;position:relative;z-index:1;}
+.catalog-vial-label{position:absolute;z-index:2;left:24%;top:43%;width:52%;height:29%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:4px 3px;color:#17243b;overflow:hidden;pointer-events:none;}
+.catalog-vial-logo{display:block;width:92%;height:24px;object-fit:contain;margin:0 auto 5px;}
+.catalog-vial-label b{display:block;width:100%;font:800 10px/1.08 Manrope,sans-serif;letter-spacing:0;text-transform:uppercase;overflow-wrap:anywhere;}
+.catalog-vial-label strong{display:block;margin-top:4px;font:800 13px/1.05 Manrope,sans-serif;color:#086bdc;text-transform:uppercase;}
+.catalog-vial-label small{display:block;margin-top:4px;font:800 4px/1 "DM Sans",sans-serif;letter-spacing:.25px;}
+/* Mais área útil para marca e identificação no vial principal */
+.hero-real-vial{width:330px;height:495px;}
+.hero-vial-label{left:22%;top:41%;width:56%;height:32%;padding:9px 7px;}
+.hero-vial-logo{width:96%;height:43px;margin-bottom:9px;}
+.hero-vial-label b{font-size:clamp(13px,1.45vw,18px);line-height:1.08;letter-spacing:0;}
+.hero-vial-label strong{font-size:clamp(15px,1.7vw,21px);margin-top:8px;}
+.hero-vial-label small{font-size:7px;margin-top:7px;letter-spacing:.5px;}
+@media(max-width:900px){.hero-real-vial{width:300px;height:450px;}}
+@media(max-width:650px){.hero-real-vial{width:270px;height:405px;transform:scale(.96);}.hero-vial-label{left:22%;top:41%;width:56%;height:32%;}.hero-vial-logo{height:34px;margin-bottom:7px;}.hero-vial-label b{font-size:13px;}.hero-vial-label strong{font-size:16px;margin-top:6px;}.hero-vial-label small{font-size:6px;margin-top:5px;}.product-visual{height:170px}.catalog-vial{width:124px;height:166px}.catalog-vial-logo{height:19px;margin-bottom:4px}.catalog-vial-label b{font-size:9px}.catalog-vial-label strong{font-size:11px}.catalog-vial-label small{font-size:3.5px}}
