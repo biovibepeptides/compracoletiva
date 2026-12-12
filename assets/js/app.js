@@ -15,6 +15,9 @@ const escapeHtml=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<
 const money=value=>Number(value||0).toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
 const productVariants=p=>(p.variants||[]).filter(v=>v.is_active).sort((x,y)=>(x.sort_order||0)-(y.sort_order||0));
 const productStartingPrice=p=>Math.min(...productVariants(p).map(v=>Number(v.price)));
+let heroVialIndex=0;let heroVialTimer=null;
+function renderHeroVial(){const name=document.querySelector("#hero-vial-name"),dose=document.querySelector("#hero-vial-dose");if(!name||!dose||!products.length)return;const available=products.filter(p=>productVariants(p).length);if(!available.length)return;const product=available[heroVialIndex%available.length],variant=productVariants(product)[0];name.textContent=product.name.toUpperCase();dose.textContent=variant?.name||"PEPTIDE";heroVialIndex=(heroVialIndex+1)%available.length;if(heroVialTimer)clearInterval(heroVialTimer);if(available.length>1)heroVialTimer=setInterval(()=>{const next=available[heroVialIndex%available.length],nextVariant=productVariants(next)[0];name.textContent=next.name.toUpperCase();dose.textContent=nextVariant?.name||"PEPTIDE";heroVialIndex=(heroVialIndex+1)%available.length;},4200);}
+
 function renderCategoryFilters(){
  const categories=[...new Set(products.map(p=>p.category).filter(Boolean))].sort((x,y)=>x.localeCompare(y,"pt-BR"));
  const el=document.querySelector("#category-filters");
@@ -28,7 +31,7 @@ async function loadCatalog(){
  const {data:vars,error:variantError}=await window.supabaseClient.from("product_variants").select("*").eq("is_active",true).order("sort_order").order("name");
  if(variantError)throw variantError;
  products=(rows||[]).map(p=>({...p,variants:(vars||[]).filter(v=>v.product_id===p.id)})).filter(p=>p.variants.length);
- renderCategoryFilters();renderProducts();
+ renderCategoryFilters();renderProducts();renderHeroVial();
 }
 function renderProducts(){
  const q=search.value.trim().toLowerCase();
