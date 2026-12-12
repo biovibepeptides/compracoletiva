@@ -7,3 +7,14 @@
 
 /* Logo oficial em imagem */
 .brand{min-width:190px}.brand-image{display:block;width:190px;height:58px;object-fit:contain;object-position:left center}.footer-brand{min-width:170px}.footer-brand .brand-image{width:170px;height:52px}@media(max-width:650px){.brand-image{width:155px;height:48px}.footer-brand .brand-image{width:155px;height:48px}}
+
+/* Frasco realista na hero com identificação dinâmica sobre o rótulo branco */
+.hero-real-vial{position:relative;z-index:2;width:270px;height:405px;display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 24px 25px #0007);}
+.hero-vial-photo{display:block;width:100%;height:100%;object-fit:contain;position:relative;z-index:1;}
+.hero-vial-label{position:absolute;z-index:2;left:24%;top:43%;width:52%;height:29%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:7px 5px;color:#17243b;overflow:hidden;pointer-events:none;}
+.hero-vial-logo{display:block;width:76%;height:25px;object-fit:contain;margin:0 auto 7px;}
+.hero-vial-label b{display:block;width:100%;font:800 clamp(8px,1vw,12px)/1.12 Manrope,sans-serif;letter-spacing:.15px;text-transform:uppercase;overflow-wrap:anywhere;}
+.hero-vial-label strong{display:block;margin-top:5px;font:800 clamp(10px,1.25vw,16px)/1.1 Manrope,sans-serif;color:#086bdc;text-transform:uppercase;}
+.hero-vial-label small{display:block;margin-top:5px;font:800 5px/1.1 "DM Sans",sans-serif;letter-spacing:.45px;}
+@media(max-width:900px){.hero-real-vial{transform:scale(.92);}}
+@media(max-width:650px){.hero-real-vial{width:230px;height:345px;transform:scale(.96);}.hero-vial-label{left:24%;top:43%;width:52%;height:29%;}.hero-vial-logo{height:21px;margin-bottom:5px;}.hero-vial-label b{font-size:9px;}.hero-vial-label strong{font-size:12px;}}
