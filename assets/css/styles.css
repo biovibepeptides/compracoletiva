@@ -59,3 +59,8 @@
 .hero-vial-label small{position:absolute;top:calc(100% + 17px);left:0;width:100%;margin:0;font-size:8px;line-height:1.2;letter-spacing:.8px;text-align:center;}
 @media(max-width:900px){.hero-art{height:440px;}.hero-real-vial{width:330px;height:495px;}.hero-vial-label{left:20%;top:39%;width:60%;height:35%;}.hero-vial-logo{height:44px;}.hero-vial-label b{font-size:16px;}.hero-vial-label strong{font-size:20px;}.hero-vial-label small{top:calc(100% + 13px);font-size:7px;}}
 @media(max-width:650px){.hero-art{height:360px;margin-top:8px;}.hero-real-vial{width:300px;height:450px;transform:scale(.96);}.hero-vial-label{left:20%;top:39%;width:60%;height:35%;padding:8px 6px;}.hero-vial-logo{height:37px;margin-bottom:8px;}.hero-vial-label b{font-size:14px;}.hero-vial-label strong{font-size:17px;margin-top:7px;}.hero-vial-label small{top:calc(100% + 10px);font-size:6px;letter-spacing:.6px;}}
+
+
+/* Contato direto pelo WhatsApp na hero */
+.btn-whatsapp{background:#20b86a;color:#fff;box-shadow:0 8px 18px #20b86a30}.btn-whatsapp:hover{background:#159957;color:#fff}@media(max-width:900px){.hero-actions{flex-wrap:wrap}}
+@media(max-width:650px){.hero-actions .btn-whatsapp{width:100%}}
