@@ -17,3 +17,36 @@
 /* Atendimento via WhatsApp */
 .welcome-actions{display:grid;justify-items:end;gap:10px}.portal-whatsapp-link{display:inline-flex;align-items:center;gap:8px;color:#16845f;font-size:10px;font-weight:800;text-decoration:none;padding:9px 13px;border:1px solid #ccebdd;border-radius:7px;background:#f2fbf6}.portal-whatsapp-link:hover{background:#e5f7ed}.group-whatsapp-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:14px 0}.group-whatsapp-actions a{text-align:center;text-decoration:none;display:flex;align-items:center;justify-content:center;min-height:43px;font-size:10px}.btn-whatsapp{background:#16845f;color:#fff;border:1px solid #16845f}.btn-whatsapp:hover{background:#116c4d;color:#fff}.group-whatsapp-actions .btn-outline-dark{margin:0}
 @media(max-width:760px){.welcome-actions{justify-items:start;margin-top:14px}.group-whatsapp-actions{grid-template-columns:1fr}.group-whatsapp-actions a{width:100%}}
+
+/* Cards de grupos: vitrine comercial sem ilustração de vial */
+.available-card{border:1px solid #e3eaf2;border-radius:15px;box-shadow:0 5px 18px #0b28500a}
+.available-card:hover{box-shadow:0 16px 38px #0b285018;transform:translateY(-4px)}
+.available-card-hero{position:relative;overflow:hidden;min-height:218px;padding:17px 20px 18px;background:linear-gradient(125deg,#071d3d 0%,#0b315f 58%,#10518b 100%);color:#fff}
+.available-card-hero:before{content:"";position:absolute;width:260px;height:260px;right:-105px;top:-145px;border:1px solid #ffffff1c;border-radius:50%;box-shadow:0 0 0 30px #ffffff08,0 0 0 65px #ffffff06;pointer-events:none}
+.available-card-top{position:relative;z-index:1;height:auto;padding:0;min-height:24px}
+.available-card-top .group-code{color:#c1d2e6}
+.available-card-hero .status-pill{background:#dff8ec;color:#14744f}
+.available-card-title{position:relative;z-index:1;margin-top:23px;max-width:95%}
+.available-kicker{font-size:8px;letter-spacing:1.8px;font-weight:800;color:#8fc8f6}
+.available-card-title h3{font:800 22px/1.2 Manrope,sans-serif;letter-spacing:-.5px;color:#fff;margin:7px 0 7px}
+.available-card-title p{font-size:10px;line-height:1.6;color:#c5d6e9;margin:0;max-width:390px}
+.group-countdown{position:relative;z-index:1;display:flex;align-items:center;gap:10px;margin-top:17px;padding-top:13px;border-top:1px solid #ffffff20}
+.countdown-icon{width:29px;height:29px;display:grid;place-items:center;border-radius:8px;background:#ffffff15;color:#b9e0ff;font-size:21px}
+.group-countdown>span:last-child{display:grid;gap:3px}
+.group-countdown small{font-size:7px;letter-spacing:1.2px;font-weight:800;color:#a9c5e2}
+.group-countdown b{font:800 14px/1.2 Manrope,sans-serif;color:#fff;font-variant-numeric:tabular-nums;letter-spacing:.4px}
+.available-info{padding:17px 20px 19px}
+.available-products-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.available-products-heading b{font:800 11px Manrope;color:#172b46}
+.available-products-heading span{font-size:8px;color:#8997a9;font-weight:700}
+.available-product-chips{display:flex;flex-wrap:wrap;gap:6px;min-height:25px}
+.available-product-chips>span{display:inline-flex;align-items:center;max-width:100%;padding:6px 9px;border-radius:5px;background:#f0f5fa;color:#40546d;font-size:8px;font-weight:700;line-height:1.2}
+.available-product-chips>span.more-products{background:#e8f2fc;color:#1268b4}
+.available-info .group-details{gap:15px;justify-content:space-between;padding:13px 0;margin:13px 0;border-top:1px solid #edf1f5;border-bottom:1px solid #edf1f5}
+.available-info .group-details div{min-width:0;gap:5px}
+.available-info .group-details small{font-size:7px;letter-spacing:.6px}
+.available-info .group-details b{font-size:9px;line-height:1.35}
+.available-info .btn{min-height:42px;border-radius:7px;font-size:10px;font-weight:800}
+.available-card.group-expired{opacity:.65}
+@media(max-width:760px){.available-grid{grid-template-columns:1fr;gap:14px}.available-card-hero{min-height:205px}.available-card-title{margin-top:19px}.available-card-title h3{font-size:21px}.available-info{padding:16px}.available-info .group-details{gap:9px}.available-info .group-details b{font-size:8px}}
+@media(max-width:380px){.available-card-hero{padding:15px}.available-card-title h3{font-size:19px}.available-info .group-details{flex-wrap:wrap}.available-info .group-details>div{flex:1 1 42%}.group-countdown b{font-size:13px}}
