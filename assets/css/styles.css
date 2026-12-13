@@ -47,3 +47,15 @@
 .detail-catalog-vial .catalog-vial-label strong{font-size:18px;margin-top:7px;}
 .detail-catalog-vial .catalog-vial-label small{font-size:6px;margin-top:6px;}
 @media(max-width:650px){.detail-visual{min-height:215px;}.detail-catalog-vial{width:150px;height:200px;}.detail-catalog-vial .catalog-vial-logo{height:23px;margin-bottom:4px;}.detail-catalog-vial .catalog-vial-label b{font-size:10px;}.detail-catalog-vial .catalog-vial-label strong{font-size:12px;margin-top:4px;}.detail-catalog-vial .catalog-vial-label small{font-size:4px;margin-top:4px;}}
+
+
+/* Hero: frasco maior, identificação mais legível e aviso separado na base */
+.hero-art{height:465px;}
+.hero-real-vial{width:365px;height:548px;}
+.hero-vial-label{left:20%;top:39%;width:60%;height:35%;padding:10px 8px;overflow:visible;}
+.hero-vial-logo{width:98%;height:49px;margin-bottom:12px;}
+.hero-vial-label b{font-size:clamp(16px,1.7vw,21px);line-height:1.08;}
+.hero-vial-label strong{font-size:clamp(19px,2vw,25px);margin-top:10px;}
+.hero-vial-label small{position:absolute;top:calc(100% + 17px);left:0;width:100%;margin:0;font-size:8px;line-height:1.2;letter-spacing:.8px;text-align:center;}
+@media(max-width:900px){.hero-art{height:440px;}.hero-real-vial{width:330px;height:495px;}.hero-vial-label{left:20%;top:39%;width:60%;height:35%;}.hero-vial-logo{height:44px;}.hero-vial-label b{font-size:16px;}.hero-vial-label strong{font-size:20px;}.hero-vial-label small{top:calc(100% + 13px);font-size:7px;}}
+@media(max-width:650px){.hero-art{height:360px;margin-top:8px;}.hero-real-vial{width:300px;height:450px;transform:scale(.96);}.hero-vial-label{left:20%;top:39%;width:60%;height:35%;padding:8px 6px;}.hero-vial-logo{height:37px;margin-bottom:8px;}.hero-vial-label b{font-size:14px;}.hero-vial-label strong{font-size:17px;margin-top:7px;}.hero-vial-label small{top:calc(100% + 10px);font-size:6px;letter-spacing:.6px;}}
