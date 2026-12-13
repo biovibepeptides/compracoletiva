@@ -50,3 +50,18 @@
 .available-card.group-expired{opacity:.65}
 @media(max-width:760px){.available-grid{grid-template-columns:1fr;gap:14px}.available-card-hero{min-height:205px}.available-card-title{margin-top:19px}.available-card-title h3{font-size:21px}.available-info{padding:16px}.available-info .group-details{gap:9px}.available-info .group-details b{font-size:8px}}
 @media(max-width:380px){.available-card-hero{padding:15px}.available-card-title h3{font-size:19px}.available-info .group-details{flex-wrap:wrap}.available-info .group-details>div{flex:1 1 42%}.group-countdown b{font-size:13px}}
+
+
+/* Informações de prazo e condições logísticas na área do participante */
+.shipping-info{margin:0 0 26px;padding:22px 24px;background:#fff;border:1px solid #dfe8f2;border-radius:13px;box-shadow:0 5px 18px #0b285008}
+.shipping-info-heading{display:flex;align-items:center;gap:12px;margin-bottom:17px}
+.shipping-info-icon{width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;border-radius:10px;background:#eaf3ff;color:#0873df;font-size:20px}
+.shipping-info-kicker{display:block;margin-bottom:4px;color:#0873df;font-size:8px;font-weight:800;letter-spacing:1.2px}
+.shipping-info-heading h2{margin:0;color:#172b46;font:800 17px/1.25 Manrope,sans-serif}
+.shipping-info-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.shipping-info-grid article{display:flex;gap:11px;padding:14px;border:1px solid #edf1f5;border-radius:9px;background:#fbfcfe}
+.shipping-info-number{width:27px;height:27px;flex:0 0 27px;display:grid;place-items:center;border-radius:7px;background:#edf4fc;color:#1768b4;font:800 10px Manrope}
+.shipping-info-grid h3{margin:1px 0 6px;color:#263a54;font:800 11px Manrope}
+.shipping-info-grid p{margin:0;color:#68788d;font-size:10px;line-height:1.65}
+.shipping-info-grid p strong{color:#253b56}
+@media(max-width:650px){.shipping-info{padding:18px 15px;margin-bottom:22px}.shipping-info-heading{align-items:flex-start}.shipping-info-heading h2{font-size:15px}.shipping-info-grid{grid-template-columns:1fr;gap:9px}.shipping-info-grid article{padding:12px}.shipping-info-grid p{font-size:10px}}
