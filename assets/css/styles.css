@@ -64,3 +64,9 @@
 /* Contato direto pelo WhatsApp na hero */
 .btn-whatsapp{background:#20b86a;color:#fff;box-shadow:0 8px 18px #20b86a30}.btn-whatsapp:hover{background:#159957;color:#fff}@media(max-width:900px){.hero-actions{flex-wrap:wrap}}
 @media(max-width:650px){.hero-actions .btn-whatsapp{width:100%}}
+
+
+/* Hero: ampliar somente a logo da Biovibe no rótulo da ampola */
+.hero-vial-logo{height:62px;width:100%;}
+@media(max-width:900px){.hero-vial-logo{height:56px;}}
+@media(max-width:650px){.hero-vial-logo{height:46px;}}
