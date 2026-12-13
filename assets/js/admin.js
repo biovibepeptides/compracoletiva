@@ -181,7 +181,7 @@ async function openParticipationEditor(id){
 $('#participation-edit-form').addEventListener('submit',async e=>{
  e.preventDefault();const f=e.currentTarget,b=$('button[type="submit"]',f);b.disabled=true;
  try{
-  const items=$('[name="selected_item"]:checked',f).map(input=>({group_item_id:input.value,quantity:Number(f.elements['quantity_'+input.value].value)}));
+  const items=Array.from($('[name="selected_item"]:checked',f)).map(input=>({group_item_id:input.value,quantity:Number(f.elements['quantity_'+input.value].value)}));
   if(!items.length)throw new Error('Selecione pelo menos um item.');
   if(items.some(x=>!Number.isInteger(x.quantity)||x.quantity<1||x.quantity>1000))throw new Error('As quantidades devem ser números inteiros entre 1 e 1000.');
   const {error}=await sb.rpc('admin_update_participation',{p_participation_id:f.elements.id.value,p_items:items,p_notes:f.elements.notes.value.trim()||null});
