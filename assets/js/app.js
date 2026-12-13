@@ -49,7 +49,7 @@ function showProduct(id){
  const vs=productVariants(selectedProduct);
  document.querySelector("#detail-name").textContent=selectedProduct.name;
  document.querySelector("#detail-vial-name").textContent=selectedProduct.name.toUpperCase();
- document.querySelector("#detail-vial-dose").textContent=vs.map(v=>v.name).join(" · ");
+ document.querySelector("#detail-vial-dose").textContent=vs[0]?.name||"PEPTIDE";
  document.querySelector("#detail-category").textContent=selectedProduct.category||"Produto";
  document.querySelector("#detail-description").textContent=selectedProduct.description||"Apresentações disponíveis:";
  document.querySelector("#detail-dose").textContent=vs.map(v=>v.name).join(", ");
