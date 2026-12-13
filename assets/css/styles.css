@@ -36,3 +36,14 @@
 .hero-vial-label small{font-size:7px;margin-top:7px;letter-spacing:.5px;}
 @media(max-width:900px){.hero-real-vial{width:300px;height:450px;}}
 @media(max-width:650px){.hero-real-vial{width:270px;height:405px;transform:scale(.96);}.hero-vial-label{left:22%;top:41%;width:56%;height:32%;}.hero-vial-logo{height:34px;margin-bottom:7px;}.hero-vial-label b{font-size:13px;}.hero-vial-label strong{font-size:16px;margin-top:6px;}.hero-vial-label small{font-size:6px;margin-top:5px;}.product-visual{height:170px}.catalog-vial{width:124px;height:166px}.catalog-vial-logo{height:19px;margin-bottom:4px}.catalog-vial-label b{font-size:9px}.catalog-vial-label strong{font-size:11px}.catalog-vial-label small{font-size:3.5px}}
+
+
+/* Popup de detalhes: mesmo vial realista dos cards do catálogo */
+.detail-visual{min-height:420px;}
+.detail-catalog-vial{width:235px;height:315px;filter:drop-shadow(0 18px 18px #172b4538);}
+.detail-catalog-vial .catalog-vial-label{left:22%;top:41%;width:56%;height:32%;padding:8px 6px;}
+.detail-catalog-vial .catalog-vial-logo{width:96%;height:39px;margin-bottom:8px;}
+.detail-catalog-vial .catalog-vial-label b{font-size:15px;line-height:1.08;}
+.detail-catalog-vial .catalog-vial-label strong{font-size:18px;margin-top:7px;}
+.detail-catalog-vial .catalog-vial-label small{font-size:6px;margin-top:6px;}
+@media(max-width:650px){.detail-visual{min-height:215px;}.detail-catalog-vial{width:150px;height:200px;}.detail-catalog-vial .catalog-vial-logo{height:23px;margin-bottom:4px;}.detail-catalog-vial .catalog-vial-label b{font-size:10px;}.detail-catalog-vial .catalog-vial-label strong{font-size:12px;margin-top:4px;}.detail-catalog-vial .catalog-vial-label small{font-size:4px;margin-top:4px;}}
