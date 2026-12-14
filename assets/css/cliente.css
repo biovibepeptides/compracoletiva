@@ -65,3 +65,6 @@
 .shipping-info-grid p{margin:0;color:#68788d;font-size:10px;line-height:1.65}
 .shipping-info-grid p strong{color:#253b56}
 @media(max-width:650px){.shipping-info{padding:18px 15px;margin-bottom:22px}.shipping-info-heading{align-items:flex-start}.shipping-info-heading h2{font-size:15px}.shipping-info-grid{grid-template-columns:1fr;gap:9px}.shipping-info-grid article{padding:12px}.shipping-info-grid p{font-size:10px}}
+
+/* Fallback: keep login visible if participant-area initialization fails. */
+#portal-login:not([hidden]){display:grid!important;}
