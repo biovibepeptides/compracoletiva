@@ -80,3 +80,25 @@ body.modal-open{overflow:hidden}
 .admin-note-label textarea{display:block;width:100%;margin-top:6px;padding:10px;border:1px solid #d9e1eb;border-radius:8px;resize:vertical}
 .admin-payment-actions{display:flex;gap:7px;flex-wrap:wrap;margin:9px 0 3px}
 @media(max-width:650px){.admin-ops-filters{display:grid;grid-template-columns:1fr}.admin-ops-filters .admin-search{max-width:none;width:100%}.admin-detail-grid{grid-template-columns:1fr}.admin-edit-item{align-items:flex-start}.admin-edit-item input[type=number]{width:72px}}
+
+/* Resumo de confirmação por grupo */
+.admin-group-progress-card .admin-card-heading{align-items:center}
+.group-progress-overview{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:4px 0 18px}
+.group-progress-overview>div{display:grid;gap:7px;padding:14px 15px;border:1px solid #e5eaf0;border-radius:9px;background:#fafbfd}
+.group-progress-overview small{font-size:10px;color:#78869a;line-height:1.4}
+.group-progress-overview strong{font:800 23px Manrope;color:#24364d}
+.group-progress-overview .is-confirmed strong{color:#23815b}
+.group-progress-overview .is-pending strong{color:#a16a13}
+.group-progress-overview .is-other strong{color:#b74450}
+.group-progress-total{padding:15px 16px;margin-bottom:16px;border:1px solid #dce8f5;border-radius:9px;background:#f5f9ff}
+.group-progress-total-head{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#415875;font-size:11px;font-weight:700}
+.group-progress-total-head strong{color:#1768bd;font-size:12px}
+.group-progress-track{height:9px;margin:11px 0 8px;overflow:hidden;border-radius:20px;background:#e3eaf3}
+.group-progress-track span{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#26976b,#47bd88);transition:width .25s}
+.group-progress-total>small{color:#8190a4;font-size:9px;line-height:1.5}
+.group-progress-table{min-width:760px}
+.admin-progress-number{display:inline-flex;min-width:30px;justify-content:center;padding:5px 8px;border-radius:20px;font-weight:800;font-size:11px}
+.admin-progress-number.confirmed{background:#e5f7ee;color:#23815b}
+.admin-progress-number.pending{background:#fff4df;color:#9a6718}
+.admin-progress-number.other{background:#fcebed;color:#b74450}
+@media(max-width:760px){.group-progress-overview{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-group-progress-card .admin-card-heading{align-items:flex-start;flex-direction:column}.group-progress-total-head{align-items:flex-start;flex-direction:column}}
