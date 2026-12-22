@@ -68,3 +68,44 @@
 
 /* Fallback: keep login visible if participant-area initialization fails. */
 #portal-login:not([hidden]){display:grid!important;}
+
+
+/* Contador regressivo em destaque nos cards de grupos */
+.available-card-hero .group-countdown{
+  gap:14px;
+  margin-top:18px;
+  padding:14px 15px;
+  border:1px solid #8bcaff42;
+  border-radius:10px;
+  background:linear-gradient(110deg,#ffffff18,#65baff12);
+  box-shadow:inset 0 1px 0 #ffffff12;
+}
+.available-card-hero .countdown-icon{
+  width:42px;
+  height:42px;
+  flex:0 0 42px;
+  border-radius:10px;
+  background:#69bdff24;
+  color:#d6edff;
+  font-size:26px;
+}
+.available-card-hero .group-countdown>span:last-child{
+  gap:5px;
+  min-width:0;
+}
+.available-card-hero .group-countdown small{
+  font-size:8px;
+  letter-spacing:1.5px;
+}
+.available-card-hero .group-countdown b{
+  font:800 clamp(19px,2vw,24px)/1.15 Manrope,sans-serif;
+  letter-spacing:.7px;
+  color:#fff;
+  text-shadow:0 2px 12px #001a3c55;
+  white-space:nowrap;
+}
+@media(max-width:380px){
+  .available-card-hero .group-countdown{padding:12px;gap:11px}
+  .available-card-hero .countdown-icon{width:38px;height:38px;flex-basis:38px;font-size:23px}
+  .available-card-hero .group-countdown b{font-size:18px;letter-spacing:.35px}
+}
